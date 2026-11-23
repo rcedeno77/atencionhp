@@ -398,7 +398,7 @@
 
         function generarTexto(propiedad) {
             if (propiedadesDestacadas.includes(propiedad.nombre)) {
-                return `👋 ¡Hola! Gracias por tu interés en ${propiedad.nombre}\n\n🗓️ Si ya tienes fecha y a tu grupo listo para vivir una escapada inolvidable, debes ingresar al siguiente anuncio, hacer clic en el botón de WhatsApp y enviar allí las fechas exactas y cuántas personas son:\n\n🔗 ${propiedad.enlace}\n\n¡Clic al enlace o a la imagen!`;
+                return `👋 ¡Hola! Gracias por tu interés en ${propiedad.nombre}\n\n👉 En el siguiente enlace encontrarás el anuncio con todos los detalles de la propiedad.\n\n🔗 ${propiedad.enlace}\n\n🗓️ Si ya tienes fecha y a tu grupo listo para vivir una escapada inolvidable, debes ingresar al anuncio, hacer clic en el botón de WhatsApp y enviar allí las fechas exactas y cuántas personas son.\n\n¡Haz clic al enlace o a la imagen para ingresar!\n\nNota: Esta propiedad no se encuentra disponible para Navidad ni Año Nuevo.`;
             } else {
                 return `👋 ¡Hola! Gracias por tu interés en ${propiedad.nombre}.\n\n🏡 En el siguiente anuncio encontrarás la información detallada de la propiedad y el enlace de contacto directo con el anfitrión para consultar disponibilidad y realizar tu reserva:\n\n🔗 ${propiedad.enlace}\n\n¡Clic al enlace o a la imagen!`;
             }
